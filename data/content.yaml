@@ -15,11 +15,19 @@ BasicInfo:
 Profile: As a Senior Network Engineer, I design, deploy, and manage the network infrastructure for small, medium and large enterprises, in routing, switching and wireless as well as securing the enterprise network devices, endpoints, data and applications. Working with the IT industry tools in network programmability and automation, cloud services and data center, DevOps and CI/CD pipelines, and cybersecurity to make the network more reliable, adaptable and trustworthy to support the business needs. I am based in Dubai, United Arab Emirates.
 
 Experience:
+  - Employer: Vipera
+    Place: Dubai, UAE
+    Positions:
+      - Title: HPC Network infrastructure Engineer
+        Date: Jan 2026 to present
+        Details:
+          - Since the beginning of January, in a network engineer role, I am handling all our clients High Performance Computing network infrastructure, as well as new deployments to run AI workloads. Notable infrastructures I design and implement are Nvidia B200/B300 GPU AI fabrics.
+        Badges: ['HPC', 'AI Frabrics', 'DC Networking infrastructure']
   - Employer: Go Freelance Dubai Internet City - Major tech hub
     Place: Dubai, UAE
     Positions:
       - Title: Senior Network Engineer
-        Date: Jan 2021 - Present
+        Date: Jan 2021 - Dec 2025
         Details:
           - Subcontracted to Dubai Federal National Council for managing and operating FNC's wired and wireless network infrastructure from access to distribution and core, as well as its server farm of physical and virtual servers.
           - Integrated Cisco Identity Services Engine (ISE) to control all endpoints network access and Cisco Catalyst / DNA Center for central management of all FNC network devices.
